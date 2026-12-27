@@ -1,0 +1,8 @@
+[tools]
+uv = "0.9.18"
+zig = "0.15.2"
+
+[tasks.insp2gphotos]
+description = "Stitch Insta360 X6 HDR photos for Google Photos"
+env = { CXX = "zig c++" }
+run = "uv run --no-project --python 3.13 --with numpy==2.3.5 --with pillow==12.2.0 python insp2gphotos"
